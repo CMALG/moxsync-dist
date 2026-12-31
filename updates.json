@@ -3,7 +3,7 @@
     "moxsync@extension": {
       "updates": [
         {
-          "version": "1.0.11",
+          "version": "1.0.12",
           "update_link": "https://raw.githubusercontent.com/CMALG/moxsync-dist/main/moxsync-firefox-latest.xpi",
           "applications": {
             "gecko": {
